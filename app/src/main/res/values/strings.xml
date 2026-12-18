@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutoffLock</string>
+    <string name="accessibility_service_label">CutoffLock Distraction Blocker</string>
+    <string name="accessibility_service_description">CutoffLock uses the AccessibilityService API only to detect when you open YouTube Shorts, Instagram Reels, Snapchat Spotlight, Facebook Reels, or apps you choose to block during study sessions, and navigates back automatically. No messages, passwords, keystrokes, or personal data are read, stored, or sent off your device.</string>
+    <string name="timer_channel_name">Focus Timer</string>
+    <string name="timer_channel_desc">Shows your live exam focus or mock-test countdown timer.</string>
+</resources>
